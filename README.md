@@ -2,7 +2,9 @@
 
 Нажмите на ссылку ниже, чтобы сразу скачать актуальную версию:
 
-## [⬇ Скачать HelpDesk-it4help.zip][(https://github.com/lebobu/rust-it4help-realese/releases/tag/155#:~:text=helpdesk%2Dit4help.zip)]
+## [⬇ Скачать HelpDesk-it4help.zip]
+(https://github.com/lebobu/rust-it4help-realese/releases/tag/155#:~:text=helpdesk%2Dit4help.zip)
+
 ### Как запустить
 1. Скачайте архив по ссылке выше.
 2. Распакуйте ZIP-архив в любую папку.
